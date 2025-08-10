@@ -1,0 +1,31 @@
+{
+  "sampleTourPackage": {
+    "image": "https://images.unsplash.com/photo-1598275277521-1885382d523a",
+    "discountInPercentage": "17%",
+    "title": "Himalayan Trek Adventure",
+    "description": "14-day trek through the Himalayas with experienced guides, breathtaking views, and comfortable accommodations. Experience the beauty of the world's highest mountain range.",
+    "duration": "14Days/13Nights",
+    "actualPrice": "$1200",
+    "discountedPrice": "$1000"
+  },
+  "additionalTours": [
+    {
+      "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4",
+      "discountInPercentage": "25%",
+      "title": "Goa Beach Paradise",
+      "description": "7-day beach vacation in Goa with water sports, nightlife, and cultural experiences. Perfect for relaxation and adventure.",
+      "duration": "7Days/6Nights",
+      "actualPrice": "$800",
+      "discountedPrice": "$600"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1528181304800-259b08848526",
+      "discountInPercentage": "15%",
+      "title": "Kerala Backwaters",
+      "description": "5-day houseboat experience through the serene backwaters of Kerala. Enjoy traditional cuisine and peaceful surroundings.",
+      "duration": "5Days/4Nights",
+      "actualPrice": "$500",
+      "discountedPrice": "$425"
+    }
+  ]
+}
